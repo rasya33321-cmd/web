@@ -1,0 +1,450 @@
+CRITICAL - 2026-05-13 08:32:45 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:33:30 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:33:30 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:33:31 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:33:31 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:01 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:01 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:02 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:02 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:02 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:37 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:34:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:37 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:38 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:39 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:39 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:37:39 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:27 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
+CRITICAL - 2026-05-13 08:45:28 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\Mahasiswa.php on line 15.
+ 1 APPPATH\Views\Mahasiswa.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php', 15)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\web-lanjut\\app\\Views\\Mahasiswa.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Mahasiswa', [], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(9): view('Mahasiswa')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\web-lanjut\\public\\index.php')
